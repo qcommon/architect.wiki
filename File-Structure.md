@@ -6,4 +6,4 @@ All files used by architect (except for textures) are stored in `assets/your-mod
  - `/item`: Item model definitions
  - `/part`: Part files (loaded via the `external` part type)
  - `/obj`: OBJ/MTL files
- - `/_factories.json`: [Custom models/parts/transforms](factories.md)
+ - `/_factories.json`: [Custom models/parts/transforms](Defining-custom-models,-parts,-or-transforms)
