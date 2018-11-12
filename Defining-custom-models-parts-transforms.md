@@ -1,5 +1,3 @@
-# Defining custom models/parts/transforms
-
 You can do this by creating a `_factories.json` file in `assets/your-modid/render`.
 This file is a JSON object which can contain the objects "transforms", "parts" and/or "models".
 
