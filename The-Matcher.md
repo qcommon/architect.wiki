@@ -1,5 +1,3 @@
-# The Matcher
-
 The matcher allows models to have different appearance based on a state (e.g. IBlockState for blocks).
 It's basically the equivalent of the "variants"/"defaults" blocks in a vanilla blockstate definition, but a lot more versatile.
 As opposed to a vanilla blockstate definition, the matcher can be used on individual values, and it isn't necessary to define
