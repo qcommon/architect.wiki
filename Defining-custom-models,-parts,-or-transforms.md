@@ -10,7 +10,7 @@ For example, if you want to create a new part "sphere", you first create a class
 part you want to parse. This method should never return null or throw an exception, instead you should log errors or warnings
 through the ParseContext and return a default value if something fails so that the parsing process can complete successfully
 and all parsing errors can be shown at once. Use the methods in the `JsonParserUtils` class to parse a variety of objects, with
-optional [Matcher](matcher.md) support.
+optional [Matcher](The-Matcher) support.
 
 Once this class is implemented, merge something like this into your
 `_factories.json` file (of course, you'll have to adjust it to your use case):
